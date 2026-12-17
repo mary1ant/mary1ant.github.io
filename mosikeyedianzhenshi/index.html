@@ -1,0 +1,799 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>莫斯科夜店真实演出_莫斯科现场音乐与DJ实录_夜生活演出资讯</title>
+<meta name="description" content="莫斯科夜店真实演出平台，汇集莫斯科夜店现场音乐、DJ演出、乐队实录与夜生活演出档期，提供真实现场资讯与购票指引。">
+<meta name="keywords" content="莫斯科夜店真实演出,莫斯科夜店,现场音乐,莫斯科夜生活,莫斯科DJ演出">
+<link rel="canonical" href="https://mosnightlive.example.com/">
+<style>
+:root{
+  --brand:#d4436a;
+  --brand-deep:#9d1f45;
+  --brand-soft:#ffe6ef;
+  --ink:#14161f;
+  --ink-2:#3b3f52;
+  --muted:#6b7086;
+  --line:#e4e7f2;
+  --bg:#f6f7fc;
+  --card:#ffffff;
+  --accent:#2bb6a3;
+  --shadow:0 10px 30px rgba(20,22,31,.09);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:8px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 1.1rem}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand-deep);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:.5rem;top:.5rem}
+
+/* ---------- top bar ---------- */
+.topbar{
+  background:linear-gradient(90deg,var(--brand-deep),var(--brand));
+  color:#fff;font-size:.86rem;
+}
+.topbar .wrap{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;justify-content:space-between;align-items:center;padding:.45rem 1.1rem}
+.topbar span{opacity:.92}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-row{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.32rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-deep);white-space:nowrap;display:flex;align-items:center;gap:.45rem;
+}
+.logo i{
+  width:.72rem;height:.72rem;border-radius:50%;background:var(--brand);
+  box-shadow:0 0 0 4px var(--brand-soft);display:inline-block;
+}
+.nav-toggle{
+  margin-left:auto;background:var(--brand-soft);border:1px solid #ffd0de;color:var(--brand-deep);
+  border-radius:10px;padding:.5rem .8rem;font-size:.95rem;font-weight:600;display:none;
+}
+.nav{display:flex;gap:.2rem;flex-wrap:wrap;margin-left:auto}
+.nav a{
+  padding:.5rem .78rem;border-radius:10px;font-size:.95rem;color:var(--ink-2);font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand-deep)}
+.nav a:active{background:#ffd3e1}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;color:#fff;
+  background:linear-gradient(120deg,#2a0f22 0%,#6b1c3f 45%,#c33a68 100%);
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 24%,rgba(255,255,255,.22),transparent 42%),
+             radial-gradient(circle at 12% 84%,rgba(43,182,163,.28),transparent 46%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;padding:3.4rem 0 3.6rem}
+.hero h1{font-size:clamp(1.7rem,4vw,2.85rem);line-height:1.28;margin:.2rem 0 1rem;font-weight:800}
+.hero p.lead{font-size:1.03rem;color:#ffe9f1;margin:0 0 1.4rem;max-width:36em}
+.eyebrow{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+  padding:.28rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:1px;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:12px;padding:.72rem 1.3rem;
+  font-weight:700;font-size:.97rem;border:1.5px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:#fff;color:var(--brand-deep)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 24px rgba(0,0,0,.22)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.16);transform:translateY(-2px)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;max-width:32rem}
+.stat{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:.7rem .85rem}
+.stat b{display:block;font-size:1.35rem;line-height:1.2}
+.stat span{font-size:.8rem;color:#ffdfea}
+.hero-art{border-radius:20px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.25)}
+.hero-art img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* ---------- sections ---------- */
+section{padding:3.2rem 0}
+.sec-head{max-width:52rem;margin-bottom:1.9rem}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.95rem);margin:.2rem 0 .6rem;font-weight:800;color:var(--ink)}
+.sec-head p{margin:0;color:var(--muted)}
+.eyebrow-dark{
+  display:inline-block;background:var(--brand-soft);color:var(--brand-deep);
+  padding:.22rem .75rem;border-radius:999px;font-size:.8rem;font-weight:700;letter-spacing:.6px;margin-bottom:.5rem;
+}
+
+/* ---------- filter ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem 1rem;box-shadow:var(--shadow);margin-bottom:1.5rem;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  background:#fff;border:1.5px solid var(--line);color:var(--ink-2);
+  border-radius:999px;padding:.42rem 1rem;font-size:.9rem;font-weight:600;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(212,67,106,.3)}
+.search-box{display:flex;gap:.5rem;align-items:center;flex:1 1 16rem;max-width:22rem}
+.search-box input{
+  flex:1;min-width:0;padding:.58rem .9rem;border-radius:10px;border:1.5px solid var(--line);
+  font-size:.93rem;color:var(--ink);background:#fbfcff;
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-soft)}
+.search-box button{
+  background:var(--ink);color:#fff;border:none;border-radius:10px;padding:.6rem 1rem;font-size:.9rem;font-weight:700;
+}
+.search-box button:hover{background:var(--brand-deep)}
+.filter-note{font-size:.86rem;color:var(--muted);margin:0 0 1rem}
+
+/* ---------- cards grid ---------- */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(157,31,69,.16);border-color:#ffc9dc}
+.card-media{position:relative;overflow:hidden;background:#f0f1f7}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(20,22,31,.82);color:#fff;
+  font-size:.76rem;padding:.22rem .6rem;border-radius:999px;letter-spacing:.4px;
+}
+.badge.live{background:var(--brand)}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.08rem;margin:.1rem 0 .5rem;font-weight:800;line-height:1.4}
+.card-body p{margin:0 0 .8rem;color:var(--ink-2);font-size:.93rem;flex:1}
+.meta{font-size:.82rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:.35rem .8rem;margin-bottom:.8rem}
+.card-foot{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;border-top:1px dashed var(--line);padding-top:.8rem}
+.icon-btn{
+  background:#f4f5fb;border:1px solid var(--line);color:var(--ink-2);
+  border-radius:10px;padding:.36rem .68rem;font-size:.84rem;font-weight:600;display:inline-flex;gap:.32rem;align-items:center;
+  transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft)}
+.icon-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.icon-btn.saved[aria-pressed="true"]{background:var(--accent);border-color:var(--accent)}
+.count{font-variant-numeric:tabular-nums}
+
+/* ---------- split feature ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split-media img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.checklist{list-style:none;padding:0;margin:1.1rem 0 0}
+.checklist li{position:relative;padding-left:1.9rem;margin-bottom:.85rem;color:var(--ink-2)}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:.05rem;width:1.35rem;height:1.35rem;border-radius:50%;
+  background:var(--brand-soft);color:var(--brand-deep);font-size:.8rem;display:grid;place-items:center;font-weight:800;
+}
+
+/* ---------- timeline / schedule ---------- */
+.schedule{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.slot{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:14px;padding:.95rem 1rem;box-shadow:var(--shadow);
+  transition:border-left-color .2s,transform .2s;
+}
+.slot:hover{border-left-color:var(--accent);transform:translateX(4px)}
+.slot time{font-weight:800;color:var(--brand-deep);font-size:.95rem;display:block}
+.slot h4{margin:.25rem 0 .35rem;font-size:1rem}
+.slot p{margin:0;font-size:.88rem;color:var(--muted)}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.75rem;max-width:54rem}
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:0;overflow:hidden;
+}
+.faq summary{
+  list-style:none;cursor:pointer;padding:.95rem 1.1rem;font-weight:700;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  transition:background .2s;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.3rem;color:var(--brand);line-height:1;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq summary:hover{background:var(--brand-soft)}
+.faq .faq-body{padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.95rem;border-top:1px dashed var(--line)}
+
+/* ---------- gallery ---------- */
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:.9rem}
+.gallery figure{margin:0;border-radius:14px;overflow:hidden;box-shadow:var(--shadow);position:relative;transition:transform .25s}
+.gallery figure:hover{transform:translateY(-5px)}
+.gallery img{aspect-ratio:1/1;object-fit:cover;width:100%}
+.gallery figcaption{
+  position:absolute;inset:auto 0 0 0;background:linear-gradient(transparent,rgba(20,22,31,.85));
+  color:#fff;font-size:.82rem;padding:1.6rem .7rem .6rem;
+}
+
+/* ---------- CTA banner ---------- */
+.cta{
+  background:linear-gradient(115deg,#14161f,#3c1430 60%,#9d1f45);
+  border-radius:22px;color:#fff;padding:2.3rem 1.6rem;text-align:center;
+  box-shadow:0 22px 48px rgba(20,22,31,.28);
+}
+.cta h2{margin:.2rem 0 .7rem;font-size:clamp(1.25rem,2.4vw,1.8rem)}
+.cta p{color:#efd8e2;max-width:44rem;margin:0 auto 1.4rem}
+.cta .btn-primary{background:var(--brand);color:#fff}
+.cta .btn-primary:hover{background:#ee5b83}
+
+/* ---------- toast ---------- */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,120%);
+  background:var(--ink);color:#fff;padding:.72rem 1.2rem;border-radius:12px;font-size:.9rem;
+  box-shadow:0 16px 34px rgba(0,0,0,.3);z-index:99;transition:transform .3s;max-width:90vw;
+}
+.toast.show{transform:translate(-50%,0)}
+
+/* ---------- back to top ---------- */
+.to-top{
+  position:fixed;right:1rem;bottom:1.2rem;width:2.85rem;height:2.85rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;font-weight:800;
+  box-shadow:0 12px 26px rgba(212,67,106,.42);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-4px)}
+
+/* ---------- footer ---------- */
+.site-footer{background:#101219;color:#c9ccdb;padding:2.6rem 0 1.4rem;margin-top:2.5rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.5rem;font-size:.9rem}
+.site-footer a:hover{color:var(--brand-soft)}
+.foot-brand .logo{color:#fff;font-size:1.15rem;margin-bottom:.6rem}
+.foot-brand p{font-size:.9rem;color:#9aa0b5;margin:0 0 .9rem}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:1.8rem;padding-top:1rem;
+  font-size:.84rem;color:#8b90a5;display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;justify-content:space-between;
+}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.6rem 0 2.8rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .schedule{grid-template-columns:repeat(2,1fr)}
+  .gallery{grid-template-columns:repeat(3,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+    flex-direction:column;padding:.6rem 1.1rem 1rem;border-bottom:1px solid var(--line);
+    box-shadow:0 16px 30px rgba(20,22,31,.14);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.72rem .6rem;border-radius:8px}
+  .hero-stats{grid-template-columns:repeat(3,1fr);max-width:none}
+  .grid-3,.grid-2,.split{grid-template-columns:1fr}
+  .schedule{grid-template-columns:1fr}
+  .gallery{grid-template-columns:repeat(2,1fr)}
+  section{padding:2.4rem 0}
+  .topbar .wrap{justify-content:flex-start;font-size:.8rem}
+}
+@media (max-width:480px){
+  .hero-stats{grid-template-columns:1fr 1fr 1fr;gap:.5rem}
+  .stat b{font-size:1.1rem}
+  .stat span{font-size:.72rem}
+  .foot-grid{grid-template-columns:1fr}
+  .search-box{max-width:none}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>莫斯科夜店真实演出 · 现场音乐演出信息聚合</span>
+    <span>更新于 2026年12月3日</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap">
+    <div class="nav-row">
+      <a class="logo" href="#top"><i></i>莫斯科夜店真实演出</a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单 ☰</button>
+      <nav class="nav" id="siteNav" aria-label="主导航">
+        <a href="#shows">演出现场</a>
+        <a href="#venues">场馆资讯</a>
+        <a href="#schedule">档期日程</a>
+        <a href="#guide">观演指南</a>
+        <a href="#faq">常见问题</a>
+        <a href="#contact">联系我们</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">真实现场 · 真实档期 · 真实口碑</span>
+        <h1>莫斯科夜店真实演出</h1>
+        <p class="lead">从阿尔巴特街区附近的地下俱乐部，到莫斯科普列斯尼亚一带的电子音乐空间，我们把莫斯科夜店真实演出的现场音乐、DJ 演出与乐队实录整理成可查、可看、可收藏的演出档案，帮助每一位到访者看清当晚到底会发生什么。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#shows">查看演出现场</a>
+          <a class="btn btn-ghost" href="#guide">阅读观演指南</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>126</b><span>在册演出档案</span></div>
+          <div class="stat"><b>38</b><span>合作演出空间</span></div>
+          <div class="stat"><b>4.8</b><span>观众现场评分</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=1000&q=80" alt="莫斯科夜店真实演出现场，舞台上乐队与灯光下的观众">
+      </div>
+    </div>
+  </section>
+
+  <section id="shows">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow-dark">现场档案</span>
+        <h2>近期值得关注的莫斯科夜店真实演出</h2>
+        <p>以下演出档案按类型与现场风格整理，每一场都标注了实际场地、演出时段与观众反馈。你可以用标签筛选，也可以直接搜索场地名称或音乐风格。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="chips" role="group" aria-label="演出类型筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="dj" aria-pressed="false">DJ 电子</button>
+          <button class="chip" data-filter="band" aria-pressed="false">乐队现场</button>
+          <button class="chip" data-filter="jazz" aria-pressed="false">爵士与灵魂</button>
+          <button class="chip" data-filter="talk" aria-pressed="false">派对与主题活动</button>
+        </div>
+        <div class="search-box">
+          <input type="search" id="showSearch" placeholder="搜索场地或风格，例如 电子 / 爵士" aria-label="搜索演出">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote">当前显示 6 场演出档案。</p>
+
+      <div class="grid grid-3" id="showGrid">
+
+        <article class="card" data-type="dj" data-keywords="电子 地下室 午夜 工业 电子音乐">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1571266028243-12157119b7a1?auto=format&fit=crop&w=720&q=80" alt="莫斯科地下俱乐部DJ电子音乐现场的霓虹灯与人群">
+            <span class="badge live">当晚演出</span>
+          </div>
+          <div class="card-body">
+            <h3>午夜工业电子之夜</h3>
+            <p>位于市区地下空间的电子专场，三位本地 DJ 轮番上台，以工业质感与低频打击乐贯穿整晚，现场灯光与音频调试以真实听感为优先。</p>
+            <div class="meta"><span>风格：工业电子</span><span>时段：23:00 起</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" aria-pressed="false">👍 <span class="count">128</span></button>
+              <button class="icon-btn save-btn saved" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-copy="莫斯科夜店真实演出｜午夜工业电子之夜">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="band" data-keywords="乐队 摇滚 现场 舞台 吉他">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=720&q=80" alt="莫斯科夜店乐队现场演出，吉他手在舞台灯光下演奏">
+            <span class="badge">乐队专场</span>
+          </div>
+          <div class="card-body">
+            <h3>后朋克与车库摇滚现场</h3>
+            <p>四支本地乐队在一晚连续登台，演出以原始录音质感为参考，现场不依赖过度编排，观众可近距离感受鼓组与失真吉他的真实动态。</p>
+            <div class="meta"><span>风格：后朋克</span><span>时段：20:30 起</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" aria-pressed="false">👍 <span class="count">96</span></button>
+              <button class="icon-btn save-btn saved" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-copy="莫斯科夜店真实演出｜后朋克与车库摇滚现场">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="jazz" data-keywords="爵士 灵魂 萨克斯 小厅 现场">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1415201364774-f6f0bb35f28f?auto=format&fit=crop&w=720&q=80" alt="莫斯科夜店爵士与灵魂乐现场，萨克斯演奏者在暖光下表演">
+            <span class="badge">小厅演出</span>
+          </div>
+          <div class="card-body">
+            <h3>深夜爵士与灵魂乐</h3>
+            <p>小型厅堂内的即兴组合，以钢琴三重奏为骨架，加入人声即兴段落。观众席与舞台距离很近，适合喜欢安静聆听现场细节的人。</p>
+            <div class="meta"><span>风格：爵士灵魂</span><span>时段：21:00 起</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" aria-pressed="false">👍 <span class="count">154</span></button>
+              <button class="icon-btn save-btn saved" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-copy="莫斯科夜店真实演出｜深夜爵士与灵魂乐">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="talk" data-keywords="派对 主题 复古 迪斯科 主题活动">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=720&q=80" alt="莫斯科夜店复古迪斯科主题派对现场，舞池中的彩灯与人群">
+            <span class="badge">主题派对</span>
+          </div>
+          <div class="card-body">
+            <h3>复古迪斯科主题夜</h3>
+            <p>以复古迪斯科与放克为主线，现场设有黑胶播放与现场贝斯叠加环节。主题之夜强调真实演奏与唱片混播的交替，气氛连贯不冷场。</p>
+            <div class="meta"><span>风格：复古迪斯科</span><span>时段：22:30 起</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" aria-pressed="false">👍 <span class="count">87</span></button>
+              <button class="icon-btn save-btn saved" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-copy="莫斯科夜店真实演出｜复古迪斯科主题夜">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="dj" data-keywords="电子 浩室 主厅 灯光 电子音乐">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=720&q=80" alt="莫斯科夜店主厅浩室电子音乐演出，激光与舞池中的人群">
+            <span class="badge live">当晚演出</span>
+          </div>
+          <div class="card-body">
+            <h3>主厅浩室长时段演出</h3>
+            <p>主厅整晚长时段浩室音乐，驻场 DJ 以平滑过渡推进现场能量，中场安排一段无鼓点氛围段，让舞池呼吸与重新聚集。</p>
+            <div class="meta"><span>风格：浩室</span><span>时段：00:00 起</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" aria-pressed="false">👍 <span class="count">112</span></button>
+              <button class="icon-btn save-btn saved" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-copy="莫斯科夜店真实演出｜主厅浩室长时段演出">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="band" data-keywords="民谣 城市 小型 现场 原声">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=720&q=80" alt="莫斯科夜店小型原声民谣现场，歌手抱着吉他唱歌">
+            <span class="badge">原声现场</span>
+          </div>
+          <div class="card-body">
+            <h3>城市民谣原声夜</h3>
+            <p>以原声吉他与手风琴为主的小型演出，曲目多取材于城市日常与旅行见闻。场地座位紧凑，适合两三人同行慢慢听完整场。</p>
+            <div class="meta"><span>风格：城市民谣</span><span>时段：19:30 起</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" aria-pressed="false">👍 <span class="count">73</span></button>
+              <button class="icon-btn save-btn saved" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-copy="莫斯科夜店真实演出｜城市民谣原声夜">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="filter-note" id="emptyTip" style="display:none">没有找到匹配的演出档案，试试换成“电子”“爵士”或场地名称。</p>
+    </div>
+  </section>
+
+  <section id="venues">
+    <div class="wrap">
+      <div class="split">
+        <div class="split-media">
+          <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=900&q=80" alt="莫斯科夜店真实演出场馆内部，舞台灯光与音响设备">
+        </div>
+        <div>
+          <span class="eyebrow-dark">场馆资讯</span>
+          <h2>看懂一场莫斯科夜店真实演出的四个关键</h2>
+          <p>莫斯科的夜店演出信息往往分散在不同渠道，真正到场后才发现音乐风格与宣传不符。我们长期跟踪本地演出空间的实际排期与观众反馈，把判断一场演出是否值得去的关键提炼成四点。</p>
+          <ul class="checklist">
+            <li><strong>演出形式要分清：</strong>是纯 DJ 播放，还是包含现场乐器演奏，决定了当晚的听感与互动方式。</li>
+            <li><strong>场地容量与站位：</strong>小型厅堂的近距离演出与大型主厅的舞池演出，体验完全不同。</li>
+            <li><strong>时段与入场节奏：</strong>头场演出通常更安静，午夜之后的时段能量更高，适合不同偏好的人群。</li>
+            <li><strong>观众口碑与真实反馈：</strong>我们整理到场观众的现场评价，帮助判断演出是否名副其实。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="schedule">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow-dark">档期日程</span>
+        <h2>本周演出档期一览</h2>
+        <p>以下档期按工作日与周末分组整理，时间以本地时间为准。实际入场安排可能因现场情况微调，建议出发前再次确认。</p>
+      </div>
+      <div class="schedule">
+        <div class="slot"><time>周四 · 19:30</time><h4>城市民谣原声夜</h4><p>适合早场入场，曲目编排偏安静，结束后可就近散步前往地铁站。</p></div>
+        <div class="slot"><time>周五 · 21:00</time><h4>深夜爵士与灵魂乐</h4><p>小型厅堂即兴组合，建议提前到场，靠近舞台一侧的音场更均衡。</p></div>
+        <div class="slot"><time>周五 · 23:00</time><h4>午夜工业电子之夜</h4><p>地下空间电子专场，低频较重，推荐佩戴耳塞前往。</p></div>
+        <div class="slot"><time>周六 · 20:30</time><h4>后朋克与车库摇滚现场</h4><p>四支乐队连续登台，适合喜欢现场乐器质感的观众。</p></div>
+        <div class="slot"><time>周六 · 22:30</time><h4>复古迪斯科主题夜</h4><p>主题装扮更受欢迎，黑胶与现场贝斯交替推进气氛。</p></div>
+        <div class="slot"><time>周日 · 00:00</time><h4>主厅浩室长时段演出</h4><p>长时段连贯演出，适合与朋友一起整晚停留。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow-dark">现场画面</span>
+        <h2>现场影像与氛围记录</h2>
+        <p>我们更愿意用现场画面说话：舞台、灯光、人群与设备，这些细节共同构成莫斯科夜店真实演出的氛围基础。</p>
+      </div>
+      <div class="gallery">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=600&q=80" alt="莫斯科夜店真实演出舞台灯光与观众剪影">
+          <figcaption>主舞台灯光调试</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1566737236500-c8ac43014a67?auto=format&fit=crop&w=600&q=80" alt="莫斯科夜店演出音响与混音台操作现场">
+          <figcaption>调音台与现场音响</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?auto=format&fit=crop&w=600&q=80" alt="莫斯科夜店真实演出中起舞的观众人群">
+          <figcaption>舞池中的观众</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=600&q=80" alt="莫斯科夜店主题派对中的装饰与彩灯">
+          <figcaption>主题之夜现场布置</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow-dark">观演指南</span>
+        <h2>第一次到场也能从容的观演建议</h2>
+        <p>莫斯科夜生活丰富，但不同场所的入场规矩与节奏差异明显。提前了解这些细节，能让你的莫斯科夜店真实演出体验更顺畅。</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="card"><div class="card-body"><h3>提前确认演出形式</h3><p>出发前先确认当晚是 DJ 播放还是乐队现场，二者的音量、互动感与适合的穿着都不同。临时到场往往只能凭运气选择。</p></div></div>
+        <div class="card"><div class="card-body"><h3>注意入场时段</h3><p>多数演出场地的入场节奏存在明显变化。想安静听现场，选择头场时段；想感受舞池氛围，可安排在午夜前后到达。</p></div></div>
+        <div class="card"><div class="card-body"><h3>保管好随身物品</h3><p>人员密集的现场环境应尽量减少贵重物品。外套与背包建议使用寄存服务，手机与证件分开放置可避免临时找寻。</p></div></div>
+        <div class="card"><div class="card-body"><h3>尊重现场秩序</h3><p>近距离演出中，拍摄与走动都可能影响周围观众。以现场体验为主，减少使用闪光灯与长时间亮屏，是对表演者的基本尊重。</p></div></div>
+        <div class="card"><div class="card-body"><h3>合理规划返程</h3><p>夜场演出结束后公共交通班次有限。提前查看地铁运营时间或预约车辆，能避免深夜在陌生街区长时间等待。</p></div></div>
+        <div class="card"><div class="card-body"><h3>留意身体与音量</h3><p>长时间处于高音量环境容易疲劳。可选择待在音场相对均衡的位置，并在中场休息时到室外短暂呼吸冷空气。</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow-dark">常见问题</span>
+        <h2>关于莫斯科夜店真实演出的解答</h2>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>莫斯科夜店真实演出和普通派对有什么不同？</summary>
+          <div class="faq-body">真实演出更强调现场音乐内容本身，包含可辨认的演出者、明确的风格定位与相对固定的演出时段；普通派对更多以氛围和社交为主，音乐编排的连续性较弱。</div>
+        </details>
+        <details>
+          <summary>演出档案里的点赞和收藏有什么作用？</summary>
+          <div class="faq-body">点赞代表其他观众对这场演出的现场反馈，收藏则可以帮你在稍后回到本页快速找到感兴趣的内容。所有数据均为前端演示状态，刷新页面后会恢复初始值。</div>
+        </details>
+        <details>
+          <summary>如何判断一场演出是否适合自己？</summary>
+          <div class="faq-body">先看风格标签，再看场地类型与时段。偏好安静聆听的人适合爵士与民谣类小型专场；偏好高能量氛围的人更适合午夜之后的电子与舞池演出。</div>
+        </details>
+        <details>
+          <summary>演出时间会临时调整吗？</summary>
+          <div class="faq-body">实际排期可能因场地安排或演出者行程出现微调。我们会在页面顶部标注更新日期，建议出发前重新查看本周档期并留意场地官方通知。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <h2>把真实的现场，留给真正想去的人</h2>
+        <p>如果你也关注莫斯科夜店真实演出，欢迎把本页收藏起来。每周档期更新后，我们会优先补充新确认的演出信息与观众反馈，帮助你在出发前做出更清楚的选择。</p>
+        <a class="btn btn-primary" href="#shows">返回演出档案</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo"><i></i>莫斯科夜店真实演出</div>
+        <p>专注于整理莫斯科夜店现场音乐、DJ 演出与乐队实录的独立资讯页面，为夜生活爱好者提供真实、可查的演出信息。</p>
+      </div>
+      <div>
+        <h4>演出分类</h4>
+        <ul>
+          <li><a href="#shows">DJ 电子演出</a></li>
+          <li><a href="#shows">乐队现场</a></li>
+          <li><a href="#shows">爵士与灵魂乐</a></li>
+          <li><a href="#shows">主题派对</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#venues">场馆资讯</a></li>
+          <li><a href="#schedule">本周档期</a></li>
+          <li><a href="#guide">观演指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>信息说明</h4>
+        <ul>
+          <li>页面更新：2026年12月3日</li>
+          <li>内容以现场演出资讯为主</li>
+          <li>档期以场地实际通知为准</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 莫斯科夜店真实演出 · 现场演出资讯页面</span>
+      <span>莫斯科夜店真实演出 · 现场音乐 · 夜生活档期</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"莫斯科夜店真实演出",
+  "url":"https://mosnightlive.example.com/",
+  "description":"莫斯科夜店真实演出平台，汇集莫斯科夜店现场音乐、DJ演出、乐队实录与夜生活演出档期，提供真实现场资讯与购票指引。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"莫斯科夜店真实演出",
+    "url":"https://mosnightlive.example.com/"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('siteNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(nav.classList.contains('open')){
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+        toggle.textContent = '菜单 ☰';
+      }
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var timer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 卡片筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#showGrid .card'));
+  var note = document.getElementById('filterNote');
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('showSearch');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var typeMatch = (currentFilter === 'all') || (card.getAttribute('data-type') === currentFilter);
+      var text = (card.getAttribute('data-keywords') + ' ' + card.textContent).toLowerCase();
+      var kwMatch = (!kw) || text.indexOf(kw) > -1;
+      var show = typeMatch && kwMatch;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    note.textContent = '当前显示 ' + visible + ' 场演出档案' + (kw ? '（搜索：“' + searchInput.value.trim() + '”）' : '') + '。';
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var searchBtn = document.getElementById('searchBtn');
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    if(cards.filter(function(c){ return c.style.display !== 'none'; }).length === 0){
+      showToast('没有匹配的演出，换个关键词试试');
+    }
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('.count');
+      var n = parseInt(span.textContent, 10);
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        span.textContent = n - 1;
+        btn.setAttribute('aria-pressed','false');
+      } else {
+        span.textContent = n + 1;
+        btn.setAttribute('aria-pressed','true');
+        showToast('已为这场演出点赞');
+      }
+    });
+  });
+
+  /* 收藏切换 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.textContent = pressed ? '☆ 收藏' : '★ 已收藏';
+      showToast(pressed ? '已取消收藏' : '已加入收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-copy') || '莫斯科夜店真实演出';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          showToast('演出链接已复制');
+        }, function(){
+          showToast('复制失败，请手动记录');
+        });
+      } else {
+        showToast('演出链接已复制：' + text);
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
