@@ -1,0 +1,974 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中国科普网_科学传播资讯平台_权威科普知识服务平台</title>
+<meta name="description" content="中国科普网提供权威科学传播资讯、自然科学解读、生活科普知识与青少年科学教育内容，打造可信赖的公众科普知识服务平台。">
+<meta name="keywords" content="中国科普网,科学传播,科普资讯,科普知识,自然科学,生活科普,青少年科普">
+<meta property="og:title" content="中国科普网_科学传播资讯平台">
+<meta property="og:description" content="权威科学传播资讯、自然科学解读与生活科普知识服务平台。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#096e8f;
+  --brand-dark:#07506a;
+  --brand-light:#e2f3f8;
+  --accent:#1aa3b0;
+  --accent-2:#f0a02a;
+  --ink:#12252d;
+  --ink-soft:#3c555e;
+  --muted:#6b838c;
+  --line:#d6e3e7;
+  --bg:#f4f9fa;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(9,65,84,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Source Han Sans SC",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 14px,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--brand-dark);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent-2);outline-offset:2px;}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em;font-weight:700;letter-spacing:.01em;}
+p{margin:0 0 1em;}
+ul{margin:0;padding:0;list-style:none;}
+.wrap{width:min(var(--maxw),92vw);margin:0 auto;}
+.skip-link{
+  position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;
+  padding:.7rem 1.1rem;z-index:999;border-radius:0 0 10px 0;
+}
+.skip-link:focus{left:0;}
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(244,249,250,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-bar{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:clamp(1.05rem,1.6vw,1.4rem);font-weight:800;color:var(--brand-dark);
+  letter-spacing:.02em;text-decoration:none;
+}
+.logo:hover{text-decoration:none;color:var(--brand);}
+.logo-mark{
+  width:2.2rem;height:2.2rem;flex:0 0 auto;border-radius:12px;
+  background:linear-gradient(140deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(9,110,143,.32);
+}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);
+  color:var(--brand-dark);border-radius:12px;padding:.5rem .8rem;font-size:.95rem;
+  cursor:pointer;font-weight:600;
+}
+.nav-toggle:hover{background:var(--brand-light);}
+.main-nav ul{display:flex;flex-wrap:wrap;gap:.15rem;align-items:center;}
+.main-nav a{
+  display:block;padding:.5rem .85rem;border-radius:10px;color:var(--ink-soft);
+  font-weight:600;font-size:.95rem;transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark);text-decoration:none;}
+.main-nav a.active{background:var(--brand);color:#fff;}
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 420px at 12% -10%,rgba(26,163,176,.22),transparent 70%),
+    radial-gradient(760px 380px at 92% 8%,rgba(240,160,42,.16),transparent 70%),
+    linear-gradient(160deg,#eff9fb,#e3f2f6 55%,#f5fbfc);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;
+  padding:clamp(2.2rem,5vw,4.4rem) 0;
+}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.4rem;
+  background:#fff;border:1px solid var(--line);color:var(--brand-dark);
+  font-size:.82rem;font-weight:700;padding:.32rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero-badge::before{content:"";width:.5rem;height:.5rem;border-radius:50%;background:var(--accent);}
+.hero h1{
+  font-size:clamp(1.75rem,3.6vw,2.9rem);
+  color:var(--brand-dark);margin-bottom:.7rem;
+}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.hero-lead{font-size:clamp(1rem,1.4vw,1.14rem);color:var(--ink-soft);max-width:36em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+  font-family:inherit;
+}
+.btn-primary{background:linear-gradient(140deg,var(--brand),var(--accent));color:#fff;box-shadow:0 6px 18px rgba(9,110,143,.28);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(9,110,143,.34);color:#fff;text-decoration:none;}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-dark);}
+.btn-ghost:hover{background:var(--brand-light);text-decoration:none;transform:translateY(-2px);}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.4rem;margin-top:1.8rem;}
+.hero-stats div{min-width:6.5rem;}
+.hero-stats b{display:block;font-size:clamp(1.3rem,2vw,1.7rem);color:var(--brand);line-height:1.2;}
+.hero-stats span{font-size:.84rem;color:var(--muted);}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid #fff;}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-figure figcaption{
+  background:#fff;font-size:.8rem;color:var(--muted);padding:.55rem .9rem;text-align:center;
+}
+/* ---------- sections ---------- */
+.section{padding:clamp(2.4rem,5vw,4rem) 0;}
+.section-head{max-width:52em;margin-bottom:1.8rem;}
+.section-head .eyebrow{
+  font-size:.8rem;font-weight:800;letter-spacing:.16em;color:var(--accent);
+  text-transform:uppercase;display:block;margin-bottom:.4rem;
+}
+.section-head h2{font-size:clamp(1.4rem,2.4vw,2rem);color:var(--brand-dark);}
+.section-head p{color:var(--ink-soft);margin-bottom:0;}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+/* ---------- filter bar ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.6rem;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem .95rem;border-radius:999px;font-size:.88rem;font-weight:600;
+  cursor:pointer;transition:.2s;font-family:inherit;
+}
+.chip:hover{background:var(--brand-light);color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{display:flex;gap:.5rem;flex-wrap:wrap;}
+.search-box input{
+  font-family:inherit;font-size:.92rem;padding:.55rem .9rem;border-radius:12px;
+  border:1px solid var(--line);background:#fff;color:var(--ink);min-width:min(220px,60vw);
+}
+.search-box input:focus{border-color:var(--accent);outline:2px solid rgba(26,163,176,.25);}
+.search-box button{
+  font-family:inherit;font-size:.9rem;font-weight:700;padding:.55rem 1.05rem;border-radius:12px;
+  border:1px solid var(--brand);background:var(--brand);color:#fff;cursor:pointer;transition:.2s;
+}
+.search-box button:hover{background:var(--brand-dark);}
+.result-note{font-size:.86rem;color:var(--muted);margin:-.6rem 0 1.2rem;}
+/* ---------- news cards ---------- */
+.news-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.3rem;
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--accent);
+}
+.card-media{position:relative;overflow:hidden;background:#e6eef0;}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s;}
+.card:hover .card-media img{transform:scale(1.06);}
+.card-tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(9,110,143,.92);color:#fff;
+  font-size:.74rem;font-weight:700;padding:.22rem .6rem;border-radius:8px;letter-spacing:.04em;
+}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body h3{font-size:1.05rem;margin:0;color:var(--brand-dark);}
+.card-body p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+.card-meta{display:flex;flex-wrap:wrap;gap:.9rem;font-size:.78rem;color:var(--muted);margin-top:auto;padding-top:.5rem;}
+.card-actions{display:flex;gap:.55rem;padding:0 1.1rem 1rem;flex-wrap:wrap;}
+.mini-btn{
+  font-family:inherit;font-size:.82rem;font-weight:700;cursor:pointer;
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.36rem .78rem;border-radius:10px;transition:.2s;
+}
+.mini-btn:hover{background:var(--brand-light);color:var(--brand-dark);border-color:var(--accent);}
+.mini-btn.on{background:var(--brand);border-color:var(--brand);color:#fff;}
+.mini-btn.saved{background:var(--accent-2);border-color:var(--accent-2);color:#3a2600;}
+.empty-note{
+  display:none;text-align:center;color:var(--muted);padding:2.4rem 1rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+/* ---------- columns / features ---------- */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.2rem;}
+.feature{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.25rem;transition:.22s;
+}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--accent);}
+.feature .ico{
+  width:2.6rem;height:2.6rem;border-radius:13px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand-dark);font-weight:800;margin-bottom:.8rem;
+}
+.feature h3{font-size:1.02rem;margin-bottom:.4rem;color:var(--brand-dark);}
+.feature p{font-size:.9rem;color:var(--ink-soft);margin-bottom:0;}
+/* ---------- knowledge split ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center;}
+.split-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.split-figure img{aspect-ratio:5/4;object-fit:cover;width:100%;}
+.check-list li{
+  position:relative;padding-left:1.7rem;margin-bottom:.75rem;color:var(--ink-soft);font-size:.94rem;
+}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:.1rem;
+  width:1.15rem;height:1.15rem;border-radius:50%;background:var(--brand-light);
+  color:var(--brand);font-size:.72rem;font-weight:800;display:grid;place-items:center;
+}
+/* ---------- timeline ---------- */
+.timeline{position:relative;padding-left:1.6rem;margin-top:1.2rem;}
+.timeline::before{content:"";position:absolute;left:.42rem;top:.4rem;bottom:.4rem;width:2px;background:var(--line);}
+.timeline li{position:relative;margin-bottom:1.3rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-1.32rem;top:.55rem;width:.68rem;height:.68rem;
+  border-radius:50%;background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 1px var(--line);
+}
+.timeline b{display:block;color:var(--brand-dark);font-size:.95rem;}
+.timeline span{font-size:.88rem;color:var(--ink-soft);}
+/* ---------- people ---------- */
+.people-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.2rem;}
+.person{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;display:flex;gap:.9rem;align-items:flex-start;transition:.22s;
+}
+.person:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.person img{
+  width:64px;height:64px;border-radius:50%;object-fit:cover;flex:0 0 auto;
+  border:2px solid var(--brand-light);
+}
+.person h3{font-size:.98rem;margin-bottom:.15rem;color:var(--brand-dark);}
+.person .role{font-size:.8rem;color:var(--accent);font-weight:700;margin-bottom:.35rem;}
+.person p{font-size:.86rem;color:var(--ink-soft);margin-bottom:.5rem;}
+.link-btn{
+  background:none;border:none;padding:0;color:var(--brand);font-weight:700;font-size:.84rem;
+  cursor:pointer;font-family:inherit;text-decoration:underline;
+}
+.link-btn:hover{color:var(--brand-dark);}
+/* ---------- FAQ ---------- */
+.faq-list{max-width:56rem;}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.75rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font-family:inherit;
+  font-size:.98rem;font-weight:700;color:var(--brand-dark);padding:1rem 3rem 1rem 1.1rem;
+  cursor:pointer;position:relative;
+}
+.faq-q::after{
+  content:"+";position:absolute;right:1.1rem;top:50%;transform:translateY(-50%);
+  font-size:1.2rem;color:var(--accent);transition:transform .25s;
+}
+.faq-item.open .faq-q::after{transform:translateY(-50%) rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-item.open .faq-a{max-height:22rem;}
+.faq-a p{padding:0 1.1rem 1.1rem;margin:0;font-size:.9rem;color:var(--ink-soft);}
+/* ---------- newsletter ---------- */
+.newsletter{
+  background:linear-gradient(140deg,var(--brand-dark),var(--brand) 55%,var(--accent));
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.8rem;align-items:center;
+}
+.newsletter h2{color:#fff;font-size:clamp(1.3rem,2.2vw,1.8rem);margin-bottom:.5rem;}
+.newsletter p{color:rgba(255,255,255,.86);margin-bottom:0;font-size:.94rem;}
+.sub-form{display:flex;gap:.55rem;flex-wrap:wrap;}
+.sub-form input{
+  flex:1 1 200px;font-family:inherit;font-size:.92rem;padding:.7rem .95rem;border-radius:12px;
+  border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.14);color:#fff;
+}
+.sub-form input::placeholder{color:rgba(255,255,255,.72);}
+.sub-form input:focus{outline:2px solid #fff;background:rgba(255,255,255,.22);}
+.sub-form button{
+  font-family:inherit;font-size:.92rem;font-weight:800;padding:.7rem 1.3rem;border-radius:12px;
+  border:none;background:#fff;color:var(--brand-dark);cursor:pointer;transition:.2s;
+}
+.sub-form button:hover{background:var(--accent-2);color:#3a2600;}
+.sub-msg{font-size:.84rem;margin-top:.6rem;min-height:1.2em;color:#fff;}
+/* ---------- footer ---------- */
+.site-footer{background:#0b2833;color:#c5dbe1;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:0;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.8rem;}
+.site-footer p,.site-footer li{font-size:.86rem;color:#a8c3cb;}
+.site-footer li{margin-bottom:.45rem;}
+.site-footer a{color:#c5dbe1;}
+.site-footer a:hover{color:#fff;}
+.footer-logo{display:flex;align-items:center;gap:.5rem;color:#fff;font-weight:800;font-size:1.1rem;margin-bottom:.7rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;color:#8fabb5;
+}
+/* ---------- toast & modal ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,120%);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.3rem;border-radius:12px;
+  font-size:.9rem;font-weight:600;box-shadow:var(--shadow);z-index:200;
+  transition:transform .3s ease;pointer-events:none;
+}
+.toast.show{transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(9,40,51,.55);display:none;place-items:center;
+  z-index:300;padding:1.2rem;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:18px;max-width:min(30rem,100%);width:100%;
+  padding:1.6rem;box-shadow:0 20px 60px rgba(0,0,0,.3);position:relative;
+}
+.modal h3{color:var(--brand-dark);margin-bottom:.5rem;}
+.modal p{font-size:.9rem;color:var(--ink-soft);}
+.modal-close{
+  position:absolute;top:.7rem;right:.9rem;background:none;border:none;font-size:1.3rem;
+  color:var(--muted);cursor:pointer;line-height:1;
+}
+.modal-close:hover{color:var(--brand-dark);}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(9,110,143,.35);opacity:0;visibility:hidden;transition:.28s;z-index:150;
+}
+#toTop.show{opacity:1;visibility:visible;}
+#toTop:hover{background:var(--brand-dark);transform:translateY(-3px);}
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .newsletter{grid-template-columns:1fr;}
+  .split{grid-template-columns:1fr;gap:1.6rem;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 4vw 1rem;
+    box-shadow:0 12px 24px rgba(9,65,84,.12);
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;align-items:stretch;gap:.1rem;}
+  .main-nav a{padding:.7rem .8rem;}
+  .header-bar{padding:.6rem 0;}
+  .hero-stats{gap:1rem;}
+  .filter-bar{flex-direction:column;align-items:stretch;}
+  .search-box{width:100%;}
+  .search-box input{flex:1 1 auto;}
+  .footer-grid{grid-template-columns:1fr;}
+  .card:hover{transform:none;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"中国科普网",
+  "url":"https://www.kepu-platform.cn/",
+  "inLanguage":"zh-CN",
+  "description":"中国科普网是面向公众的科学传播资讯平台，提供自然科学解读、生活科普知识与青少年科学教育内容。",
+  "publisher":{
+    "@type":"Organization",
+    "name":"中国科普网",
+    "description":"以科学传播为核心的公众科普知识服务平台"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-bar">
+    <a class="logo" href="#home">
+      <span class="logo-mark" aria-hidden="true">科</span>
+      中国科普网
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 栏目</button>
+    <nav class="main-nav" id="mainNav" aria-label="站内导航">
+      <ul>
+        <li><a href="#home" class="active">首页</a></li>
+        <li><a href="#news">科普资讯</a></li>
+        <li><a href="#fields">科学领域</a></li>
+        <li><a href="#life">生活科普</a></li>
+        <li><a href="#people">科普人物</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#subscribe">订阅</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <span class="hero-badge">科学传播 · 权威科普</span>
+        <h1>中国科普网：让每一次<em>科学传播</em>都值得信赖</h1>
+        <p class="hero-lead">从天文观测到生命科学，从日常健康到低碳生活，中国科普网持续整理可靠、可读、可验证的科普内容，帮助公众建立清晰的科学认知框架，也为青少年科学教育提供长期陪伴。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#news">浏览最新科普资讯</a>
+          <a class="btn btn-ghost" href="#subscribe">免费订阅科普周刊</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>128+</b><span>科普专题持续更新</span></div>
+          <div><b>36</b><span>科学领域专题栏目</span></div>
+          <div><b>2400万</b><span>年度科普阅读人次</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=70" alt="地球与星空背景下的科学传播主题视觉，象征中国科普网面向公众的科普知识服务">
+        <figcaption>科学传播主题视觉：从宇宙尺度到日常生活</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section class="section" id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Science News</span>
+        <h2>科普资讯精选：本周正在发生的科学传播热点</h2>
+        <p>本栏目聚焦具有公共价值的科学话题，用通俗语言还原研究逻辑与证据边界。你可以按主题筛选，也可以直接搜索关键词，找到与中国科普网长期追踪的科普议题。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="chips" id="chips" role="group" aria-label="科普资讯分类筛选">
+          <button class="chip active" data-cat="all" type="button">全部</button>
+          <button class="chip" data-cat="space" type="button">天文航天</button>
+          <button class="chip" data-cat="life" type="button">生命科学</button>
+          <button class="chip" data-cat="tech" type="button">信息科技</button>
+          <button class="chip" data-cat="earth" type="button">地球与环境</button>
+          <button class="chip" data-cat="health" type="button">健康科普</button>
+        </div>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索科普资讯关键词" aria-label="搜索科普资讯关键词">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote">共展示 6 条科普资讯，点击分类标签或输入关键词可实时筛选。</p>
+
+      <div class="news-grid" id="newsGrid">
+        <article class="card" data-cat="space" data-title="深空探测数据公开科学传播如何读懂遥测">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=700&q=70" alt="航天器在地球轨道运行的科普配图，对应中国科普网的深空探测资讯">
+            <span class="card-tag">天文航天</span>
+          </div>
+          <div class="card-body">
+            <h3>深空探测数据公开，科学传播如何读懂遥测</h3>
+            <p>当遥测数据向公众开放，解读方式决定理解质量。本期梳理轨道参数、能量预算与信号延迟三个关键概念，帮助读者建立阅读航天新闻的基本框架。</p>
+            <div class="card-meta"><span>2026-12-01</span><span>阅读 1.8 万</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button">👍 点赞 <span class="num">326</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="life" data-title="合成生物学科普从实验室走向公共讨论">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=700&q=70" alt="实验室显微操作场景配图，介绍生命科学类科普内容">
+            <span class="card-tag">生命科学</span>
+          </div>
+          <div class="card-body">
+            <h3>合成生物学：从实验室走向公共讨论</h3>
+            <p>基因线路设计、细胞工厂与生物安全评估，正在成为公众关注的话题。中国科普网以可核查的行业资料梳理其应用边界与风险讨论框架。</p>
+            <div class="card-meta"><span>2026-11-29</span><span>阅读 1.3 万</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button">👍 点赞 <span class="num">214</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="tech" data-title="人工智能训练能耗的科普解析">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=700&q=70" alt="数据中心与算法可视化配图，对应信息科技科普资讯">
+            <span class="card-tag">信息科技</span>
+          </div>
+          <div class="card-body">
+            <h3>人工智能训练能耗：一次科普解析</h3>
+            <p>算力增长带来的能源消耗如何计算？从芯片制程到散热方案，本文用可理解的对照数据说明模型训练与推理阶段的能耗差异。</p>
+            <div class="card-meta"><span>2026-11-27</span><span>阅读 2.4 万</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button">👍 点赞 <span class="num">489</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="earth" data-title="城市内涝与海绵城市建设中的科学原理">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=70" alt="降雨中的城市绿地配图，介绍海绵城市与城市内涝科普知识">
+            <span class="card-tag">地球与环境</span>
+          </div>
+          <div class="card-body">
+            <h3>城市内涝与海绵城市建设的科学原理</h3>
+            <p>透水铺装、下凹绿地与调蓄池如何协同工作？本文拆解地表径流过程，用等效水位的方式解释为什么单点改造难以解决系统性内涝。</p>
+            <div class="card-meta"><span>2026-11-24</span><span>阅读 9,760</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button">👍 点赞 <span class="num">167</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="health" data-title="读懂体检报告中的常见指标">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&w=700&q=70" alt="医生查看体检指标报告的配图，用于健康科普栏目">
+            <span class="card-tag">健康科普</span>
+          </div>
+          <div class="card-body">
+            <h3>读懂体检报告：科学解读常见指标</h3>
+            <p>血糖、血脂、尿酸与同型半胱氨酸的参考范围为何因人而异？中国科普网邀请专业解读，说明单次异常与趋势变化之间的区别。</p>
+            <div class="card-meta"><span>2026-11-20</span><span>阅读 3.1 万</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button">👍 点赞 <span class="num">742</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="space" data-title="天文观测入门如何选择日食观测方式">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?auto=format&fit=crop&w=700&q=70" alt="夜空星野摄影配图，介绍日食观测与天文科普方法">
+            <span class="card-tag">天文航天</span>
+          </div>
+          <div class="card-body">
+            <h3>天文观测入门：如何安全观测日食</h3>
+            <p>滤镜等级、口径限制与观测时长的安全边界是新手最容易忽略的部分。本文给出可操作的观测流程清单，并说明为什么目视与相机需要不同的防护方案。</p>
+            <div class="card-meta"><span>2026-11-16</span><span>阅读 1.1 万</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button">👍 点赞 <span class="num">198</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button">复制链接</button>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-note" id="emptyNote">没有找到匹配的科普资讯。试试更换关键词，例如“天文”“健康”或“环境”。</p>
+    </div>
+  </section>
+
+  <!-- FIELDS -->
+  <section class="section alt" id="fields">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Knowledge Fields</span>
+        <h2>科学领域专题：中国科普网长期追踪的六个方向</h2>
+        <p>不同学科有各自的知识结构，也有各自的传播难点。我们把科普内容按领域组织，让读者既能系统阅读，也能按兴趣检索。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">☄</div>
+          <h3>天文与航天</h3>
+          <p>从太阳系探测到深空观测技术，讲解轨道、光谱与望远镜工作原理，帮助公众理解航天新闻背后的物理基础。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">🧬</div>
+          <h3>生命与医学</h3>
+          <p>聚焦细胞生物学、基因编辑与公共卫生话题，强调证据等级与实验设计的可解释性，避免结论被过度放大。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">⌘</div>
+          <h3>信息与计算</h3>
+          <p>解读算法、芯片、网络安全与数据隐私，用结构化图示降低技术门槛，让科普阅读真正服务于判断力提升。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">🌍</div>
+          <h3>地球与环境</h3>
+          <p>关注气候变化、水资源与生物多样性，通过实地案例说明生态系统的相互作用，以及公众可参与的行动方式。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">⚙</div>
+          <h3>工程与材料</h3>
+          <p>从桥梁结构到新能源材料，介绍工程验证流程与安全冗余设计，让“看得见的工程”与“看不见的原理”建立联系。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">🎓</div>
+          <h3>科学教育</h3>
+          <p>面向教师与家长提供实验设计与科学方法训练建议，强调提问、假设与证据链，帮助青少年形成科学思维习惯。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIFE / SPLIT -->
+  <section class="section" id="life">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Daily Science</span>
+        <h2>生活科普：把科学方法带进日常决策</h2>
+        <p>科学传播最终要回到生活。中国科普网整理了一批可被日常检验的知识要点，希望在信息繁杂时给读者一份更清晰的参考。</p>
+      </div>
+      <div class="split">
+        <figure class="split-figure">
+          <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=900&q=70" alt="校园科普课堂场景配图，体现生活科普与青少年科学教育主题">
+        </figure>
+        <div>
+          <h3>从阅读到行动的四条线索</h3>
+          <ul class="check-list">
+            <li><strong>先看证据来源。</strong>区分观察研究、对照实验与建模推演，理解不同证据强度对应的结论边界。</li>
+            <li><strong>分清“相关”与“因果”。</strong>多数生活实验存在混杂变量，科普解读应说明控制条件是否充分。</li>
+            <li><strong>关注剂量与时间。</strong>水、盐、糖、维生素都存在适宜区间，脱离剂量的“有害”或“有效”都缺乏意义。</li>
+            <li><strong>把不确定性说出来。</strong>可靠的科普不回避误差与未知，而是说明目前认知到了哪一步。</li>
+          </ul>
+          <p style="font-size:.9rem;color:var(--muted);margin-top:.4rem;">这些线索也是中国科普网选题评审的基本标准，避免以情绪化表达替代科学论证。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE / latest updates -->
+  <section class="section alt" id="updates">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Updates</span>
+        <h2>近期科普传播动态</h2>
+        <p>记录中国科普网近期的内容更新与公共科普活动，帮助读者了解平台在科学传播网络中的工作节奏。</p>
+      </div>
+      <ul class="timeline">
+        <li><b>2026-12-02 · 专题上线</b><span>“冬季室内空气与呼吸健康”科普专题发布，包含湿度、通风与颗粒物三个解读模块。</span></li>
+        <li><b>2026-11-26 · 内容评审</b><span>完成本季度科普稿件的方法论复核，新增 14 条证据等级标注与参考文献说明。</span></li>
+        <li><b>2026-11-18 · 校园合作</b><span>与多地中学科学社团联合开展观测与实验记录活动，累计发布学生科普作品 62 篇。</span></li>
+        <li><b>2026-11-05 · 平台升级</b><span>科普资讯页面新增分类筛选与关键词检索功能，移动端阅读流畅度同步优化。</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- PEOPLE -->
+  <section class="section" id="people">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">People</span>
+        <h2>科普人物：让知识走出实验室的人</h2>
+        <p>科学传播是一项协作工作，既需要研究者的严谨，也需要传播者的耐心。以下内容介绍参与科普创作的长期作者与内容评审。</p>
+      </div>
+      <div class="people-grid">
+        <div class="person">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=70" alt="科普作者林予衡肖像配图">
+          <div>
+            <h3>林予衡</h3>
+            <div class="role">天文科普撰稿人</div>
+            <p>长期撰写观测方法类科普内容，擅长把仪器参数翻译成公众可理解的判断标准。</p>
+            <button class="link-btn" type="button" data-person="林予衡|天文科普撰稿人，关注观测方法与航天新闻解读，累计为中国科普网撰写科普稿件八十余篇。">查看简介</button>
+          </div>
+        </div>
+        <div class="person">
+          <img src="https://images.unsplash.com/photo-1547425260-76bcadfb4f2c?auto=format&fit=crop&w=200&q=70" alt="生命科学科普作者周研肖像配图">
+          <div>
+            <h3>周研</h3>
+            <div class="role">生命科学内容评审</div>
+            <p>负责医学与生命科学稿件的证据等级复核，强调结论与样本条件的对应关系。</p>
+            <button class="link-btn" type="button" data-person="周研|生命科学内容评审，负责医学类科普稿件的证据等级复核，主张用清晰的边界说明替代绝对化结论。">查看简介</button>
+          </div>
+        </div>
+        <div class="person">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=70" alt="环境科普作者陈嘉树肖像配图">
+          <div>
+            <h3>陈嘉树</h3>
+            <div class="role">地球与环境编辑</div>
+            <p>专注城市生态与水资源话题，擅长通过实地案例解释系统性问题的成因。</p>
+            <button class="link-btn" type="button" data-person="陈嘉树|地球与环境编辑，长期追踪城市生态、水资源管理与气候议题，偏好以实地案例支撑科普叙事。">查看简介</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section alt" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见问答</h2>
+        <p>关于中国科普网的内容来源、使用方式与科学传播原则，这里列出读者最常提出的问题。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">中国科普网的科普内容如何保证准确性？</button>
+          <div class="faq-a"><p>我们采用选题评审、材料核查与领域复核三道流程。涉及健康、生物安全等敏感议题时，会明确标注证据类型、样本规模与适用条件，并在文末列出参考依据，便于读者自行核对。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">普通读者怎样利用科普资讯提升判断力？</button>
+          <div class="faq-a"><p>建议先区分事实陈述与观点表达，再关注研究对象的范围与测量方式。遇到“显著”“突破”等表述时，可回到原始研究中寻找对照条件与误差范围，避免被单一数字带离语境。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">青少年科学教育可以从哪些科普内容入手？</button>
+          <div class="faq-a"><p>可从可观察、可重复的小实验开始，例如光照与植物生长、简单电路测量、水质酸碱度记录。重点不在于结果是否“好看”，而在于记录变量、对比条件与解释异常现象。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">科普文章中的术语较多，阅读门槛会很高吗？</button>
+          <div class="faq-a"><p>中国科普网在首次出现专业术语时会给出简明定义，并用生活化类比辅助理解，同时保留必要的前提条件，避免因过度简化而产生误解。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何向我们提供科普线索或反馈？</button>
+          <div class="faq-a"><p>可通过页面底部的订阅与联系入口提交线索，说明话题背景与可查证的公开资料。编辑部会按选题价值与证据充分程度安排后续跟进。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUBSCRIBE -->
+  <section class="section" id="subscribe">
+    <div class="wrap">
+      <div class="newsletter">
+        <div>
+          <h2>订阅中国科普网周刊</h2>
+          <p>每周一封邮件，汇总值得关注的科学传播资讯、科普知识解读与科学教育实践案例。随时可退订，不发送无关内容。</p>
+        </div>
+        <div>
+          <form class="sub-form" id="subForm" novalidate>
+            <input type="email" id="subEmail" placeholder="请输入你的邮箱" aria-label="订阅邮箱">
+            <button type="submit">立即订阅</button>
+          </form>
+          <p class="sub-msg" id="subMsg" role="status"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span class="logo-mark" aria-hidden="true">科</span>中国科普网</div>
+        <p>中国科普网是以科学传播为核心的公众科普知识服务平台，持续提供自然科学解读、生活科普与青少年科学教育内容。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#news">科普资讯</a></li>
+          <li><a href="#fields">科学领域</a></li>
+          <li><a href="#life">生活科普</a></li>
+          <li><a href="#people">科普人物</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>科普方向</h3>
+        <ul>
+          <li>天文与航天科普</li>
+          <li>生命与医学解读</li>
+          <li>地球与环境知识</li>
+          <li>信息与计算科普</li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li>科普线索提交</li>
+          <li>内容更正与勘误</li>
+          <li>校园科普合作</li>
+          <li>媒体转载说明</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 中国科普网 · 科学传播与科普知识服务平台</span>
+      <span>内容供科普参考，不替代专业诊疗与工程评估意见</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭">×</button>
+    <h3 id="modalTitle">作者简介</h3>
+    <p id="modalBody"></p>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 1. 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 栏目';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 栏目';
+    }
+  });
+
+  /* 2. 分类筛选 + 关键词搜索 */
+  var chips = document.querySelectorAll('#chips .chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#newsGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var resultNote = document.getElementById('resultNote');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.getAttribute('data-title') + ' ' + card.textContent).toLowerCase();
+      var okCat = (currentCat === 'all') || (cat === currentCat);
+      var okKw = !kw || text.indexOf(kw) !== -1;
+      if(okCat && okKw){ card.style.display = ''; shown++; }
+      else{ card.style.display = 'none'; }
+    });
+    resultNote.textContent = '共展示 ' + shown + ' 条科普资讯' + (kw ? '，关键词“' + searchInput.value.trim() + '”' : '') + '。';
+    emptyNote.style.display = shown === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 3. 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');
+        numEl.textContent = n - 1;
+      }else{
+        btn.classList.add('on');
+        numEl.textContent = n + 1;
+      }
+    });
+  });
+
+  /* 4. 收藏状态切换 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏：该科普资讯' : '已取消收藏');
+    });
+  });
+
+  /* 5. 复制链接 Toast */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = window.location.href.split('#')[0];
+      function done(){ showToast('链接已复制，可分享给朋友阅读'); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done, done);
+      }else{
+        var ta = document.createElement('textarea');
+        ta.value = url; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); }catch(err){}
+        document.body.removeChild(ta); done();
+      }
+    });
+  });
+
+  /* 6. FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 7. 作者信息弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  function closeModal(){ modalMask.classList.remove('show'); }
+  document.querySelectorAll('[data-person]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var parts = btn.getAttribute('data-person').split('|');
+      modalTitle.textContent = parts[0] + ' · 简介';
+      modalBody.textContent = parts[1] || '';
+      modalMask.classList.add('show');
+    });
+  });
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* 8. 订阅表单前端反馈 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = (subEmail.value || '').trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val)){
+      subMsg.textContent = '请输入有效的邮箱地址后再订阅。';
+      return;
+    }
+    subMsg.textContent = '订阅成功！科普周刊将发送至 ' + val;
+    subEmail.value = '';
+    showToast('已成功订阅中国科普网周刊');
+  });
+
+  /* 9. 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var idx = 0;
+    sections.forEach(function(sec, i){ if(sec && sec.offsetTop <= pos){ idx = i; } });
+    navLinks.forEach(function(a,i){ a.classList.toggle('active', i === idx); });
+  }, {passive:true});
+})();
+</script>
+</body>
+</html>
